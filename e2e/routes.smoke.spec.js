@@ -13,6 +13,7 @@ const ROUTES = {
   '/teams': '/teams',
   // Members-only: a signed-out visitor lands on the sign-in door.
   '/lounge': '/login',
+  '/lounge/tutor': '/login',
   '/admin': '/login',
   '/login': '/login',
   '/verify-certificate': '/verify-certificate',
